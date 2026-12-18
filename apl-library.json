@@ -1,0 +1,20 @@
+{
+  "name": "audinterface",
+  "package": "audinterface",
+  "version": "1.0.0",
+  "title": "مكتبة audinterface للغة APL",
+  "description": "مكتبة audinterface للغة APL. كلمات عربية للغة APL تلف حزمة audinterface.",
+  "entry": "audinterface_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "audinterface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "audinterface"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-audinterface"
+}
